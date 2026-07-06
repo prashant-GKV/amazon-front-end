@@ -1,8 +1,12 @@
 # Amazon Front End Clone
 
+🌐 **English** | [हिन्दी](README.hi.md)
+
 A clone of the Amazon.com homepage front end, built with pure **HTML** and **CSS** — no frameworks, no JavaScript, no build tools required.
 
 ## 📸 Preview
+
+![Amazon Front End Clone Screenshot](screenshot.png)
 
 The page recreates the classic Amazon homepage layout, including:
 
@@ -20,6 +24,7 @@ amazon/
 ├── style.css         # All styling for the page
 ├── amazon_logo.png   # Amazon logo used in the navbar
 ├── hero_image.jpg    # Hero banner background
+├── screenshot.png    # Full-page screenshot of the site
 └── box1..box8_image.jpg  # Images for the eight category cards
 ```
 
