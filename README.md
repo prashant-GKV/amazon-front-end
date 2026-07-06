@@ -79,4 +79,4 @@ No installation or dependencies needed.
 
 ## ⚠️ Disclaimer
 
-This project is for **educational purposes only**. It is a front-end practice clone and is not affiliated with, endorsed by, or connected to Amazon.com, Inc. All trademarks and images belong to their respective owners.
+This project is for **educational purposes only**. It is a front-end practice clone and is not affiliated with, or connected to Amazon.com, Inc. All trademarks and images belong to their respective owners.
